@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+
 """
 AEGIS-PERIMETER OS - Edge-AI Perimeter Defense & Anti-Sabotage Engine
 License: MIT / CC0-1.0 (Open-Source Public Good)
